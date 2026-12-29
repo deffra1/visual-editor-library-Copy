@@ -2,5 +2,18 @@
 {
   "catalogue_version": "1.0",
   "library_name": "Visual HTML Editor Template Library",
-  "templates": []
+  "templates": [
+    {
+      "id": "evenings-worth-remembering",
+      "name": "Evenings Worth Remembering",
+      "description": "A cinematic lakeside experience with aurora, floating lanterns and interactive water.",
+      "category": "Animated Hero",
+      "version": "1.0.0",
+      "release_tag": "v1.0.0",
+      "package_url": "https://github.com/deffra1/visual-editor-library-Copy/releases/download/v1.0.0/evenings-worth-remembering-v1.0.0.zip",
+      "preview": null,
+      "featured": true,
+      "requires": ["webgl"]
+    }
+  ]
 }
